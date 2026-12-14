@@ -931,3 +931,5 @@ figcaption {
     display: block;
   }
 }
+
+.new-tools{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}.new-tools .tool-card{display:block}.new-tools h3{font-size:28px}@media(max-width:760px){.new-tools{grid-template-columns:1fr}}
